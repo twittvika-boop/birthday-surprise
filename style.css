@@ -2253,3 +2253,27 @@ select {
         font-size: 11px;
     }
 }
+
+/* CORRECCIÓN RULETA — SAFARI IPHONE */
+
+.wheel-container {
+    position: relative;
+    width: 100%;
+    max-width: 310px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+    margin: 45px auto 30px;
+}
+
+#gift-wheel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
